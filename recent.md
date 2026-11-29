@@ -1,8 +1,8 @@
 # Recent project activity
 
-2026-10-30 – 2026-11-28 · public repositories · excludes profile maintenance.
+2026-10-31 – 2026-11-29 · public repositories · excludes profile maintenance.
 
-**7 commits · 5 PRs merged · 6 PRs opened**
+**7 commits · 4 PRs merged · 5 PRs opened**
 
 ## Recently shipped
 
