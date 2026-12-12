@@ -2,7 +2,7 @@
   <source media="(max-width: 600px) and (prefers-color-scheme: light)" srcset="./assets/cover-light-mobile.svg" />
   <source media="(max-width: 600px)" srcset="./assets/cover-dark-mobile.svg" />
   <source media="(prefers-color-scheme: light)" srcset="./assets/cover-light.svg" />
-  <img src="./assets/cover-dark.svg" width="100%" alt="Artem Zabihailo — Senior iOS Developer. Fintech, wallets and secure messaging. Building production apps since 2019." />
+  <img src="./assets/cover-dark.svg" width="100%" alt="Artem Zabihailo — Senior iOS Engineer. Fintech and consumer apps. Building production apps since 2019." />
 </picture>
 
 <p align="center">
@@ -11,7 +11,10 @@
   <a href="https://github.com/yatimi?tab=repositories"><b>Code ↗</b></a>
 </p>
 
-I build native iOS apps with **Swift, SwiftUI, and UIKit**. My focus: thoughtful interfaces, clear architecture, and privacy-conscious engineering.
+I build native **fintech and consumer apps** with **Swift, SwiftUI, and UIKit**. I’ve led iOS development from architecture through release, with hands-on work in secure payments, real-time messaging, and performance optimization.
+
+- Built two fintech apps as the sole iOS developer, including a configurable white-label architecture and a token-based design system for one of them.
+- Cut load time for large conversations by over 35% in an encrypted messenger by moving Matrix and Core Data synchronization off the main thread and paginating message history.
 
 <p>
   <img src="https://img.shields.io/badge/Swift-F05138?style=flat-square&amp;logo=swift&amp;logoColor=white" alt="Swift" />
@@ -25,11 +28,10 @@ I build native iOS apps with **Swift, SwiftUI, and UIKit**. My focus: thoughtful
 
 | Focus | Technologies & practices |
 | :--- | :--- |
-| **Architecture** | MVVM · TCA · Coordinators · Modular & Clean Architecture |
-| **Fintech & security** | EVM · Account abstraction · Keychain · Biometrics · Passkeys |
-| **Payments** | Apple Pay · Stripe · StoreKit · Crypto exchange integrations |
-| **Data & real-time** | GraphQL · REST · WebSockets · Matrix · Core Data · SwiftData · Realm |
-| **Quality & delivery** | XCTest · UI Testing · Fastlane · Firebase · Sentry |
+| **Architecture** | MVVM · Coordinator pattern · Modular architecture · Design systems |
+| **Payments & security** | StoreKit · Apple Pay · Stripe · Passkeys · Keychain |
+| **Networking & data** | REST APIs · GraphQL · WebSockets · Matrix SDK · Core Data · Realm |
+| **Quality & delivery** | XCTest · Swift Testing · UI testing · Instruments · Crashlytics · Fastlane · CI/CD · TestFlight |
 
 ### Selected projects
 
