@@ -50,19 +50,6 @@ I build native **fintech and consumer apps** with **Swift, SwiftUI, and UIKit**.
 
 **[pnl ↗](https://github.com/yatimi/pnl)** — a minimal pixel-style profit and loss journal. A side project in TypeScript.
 
-### Currently building
-
-<a href="https://github.com/yatimi/yatimi/blob/profile-widgets/recent.md">
-  <picture>
-    <source media="(max-width: 600px) and (prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/yatimi/yatimi/profile-widgets/activity-light-mobile.svg" />
-    <source media="(max-width: 600px)" srcset="https://raw.githubusercontent.com/yatimi/yatimi/profile-widgets/activity-dark-mobile.svg" />
-    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/yatimi/yatimi/profile-widgets/activity-light.svg" />
-    <img src="https://raw.githubusercontent.com/yatimi/yatimi/profile-widgets/activity-dark.svg" width="100%" alt="My last 30 days on GitHub: public project commits, pull requests, and recently merged work. Open activity details." />
-  </picture>
-</a>
-
-<sub>Refreshed daily · Public repositories only · Profile maintenance excluded · <a href="https://github.com/yatimi/yatimi/blob/profile-widgets/recent.md">Activity details ↗</a></sub>
-
 ---
 
 <p align="center"><a href="https://www.linkedin.com/in/artem-zabihailo/">Let’s connect ↗</a> &nbsp; · &nbsp; <a href="https://t.me/tommystork">Say hello on Telegram ↗</a></p>
