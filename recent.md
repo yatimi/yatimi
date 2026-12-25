@@ -1,14 +1,14 @@
 # Recent project activity
 
-2026-11-25 – 2026-12-24 · public repositories · excludes profile maintenance.
+2026-11-26 – 2026-12-25 · public repositories · excludes profile maintenance.
 
-**32 commits · 24 PRs merged · 33 PRs opened**
+**65 commits · 43 PRs merged · 52 PRs opened**
 
 ## Recently shipped
 
-<p><a href="https://github.com/yatimi/FinAI/pull/56"><strong>Cover first-day currencies and payments due tomorrow</strong></a><br /><sub>yatimi/FinAI · #56 · merged 2026-12-14</sub></p>
-<p><a href="https://github.com/yatimi/FinAI/pull/55"><strong>Cover duplicate evidence ordering and similarity boundaries</strong></a><br /><sub>yatimi/FinAI · #55 · merged 2026-12-14</sub></p>
-<p><a href="https://github.com/yatimi/FinAI/pull/54"><strong>Verify both iOS test bundles on manual release runs</strong></a><br /><sub>yatimi/FinAI · #54 · merged 2026-12-14</sub></p>
+<p><a href="https://github.com/yatimi/UnveilKit/pull/28"><strong>Release UnveilKit 0.2.1</strong></a><br /><sub>yatimi/UnveilKit · #28 · merged 2026-12-25</sub></p>
+<p><a href="https://github.com/yatimi/UnveilKit/pull/27"><strong>Clarify drag recognition and automatic reveal requests</strong></a><br /><sub>yatimi/UnveilKit · #27 · merged 2026-12-25</sub></p>
+<p><a href="https://github.com/yatimi/UnveilKit/pull/26"><strong>Give peel demo controls room at accessibility text sizes</strong></a><br /><sub>yatimi/UnveilKit · #26 · merged 2026-12-25</sub></p>
 
 Commits follow GitHub contribution rules. The calendar counts commits and PRs opened. Merged PRs include changes to the author’s own projects; merging does not necessarily mean a release.
 
