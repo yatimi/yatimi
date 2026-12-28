@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="540" height="184" viewBox="0 0 540 184" role="img" aria-labelledby="title">
+<title id="title">ProtectedPasteboard — Control what gets copied, where it goes and when it expires.</title>
+<defs><linearGradient id="silver" x2="0" y2="1"><stop offset="0" stop-color="#9ca4ab"/><stop offset="0.22" stop-color="#e8f0f3"/><stop offset="0.48" stop-color="#fffffc"/><stop offset="0.83" stop-color="#dbe1e3"/><stop offset="1" stop-color="#acbabe"/></linearGradient><linearGradient id="metal" x2=".83" y2=".6"><stop offset="0" stop-color="#252c32"/><stop offset="0.14" stop-color="#c9d1d2"/><stop offset="0.24" stop-color="#687073"/><stop offset="0.4" stop-color="#eef4f7"/><stop offset="0.49" stop-color="#ffffff"/><stop offset="0.66" stop-color="#82898d"/><stop offset="0.75" stop-color="#43494c"/><stop offset="1" stop-color="#d9e3e3"/></linearGradient><linearGradient id="edge" x2=".83" y2=".6"><stop offset="0" stop-color="#677679"/><stop offset="0.22" stop-color="#f3f8f7"/><stop offset="0.45" stop-color="#495458"/><stop offset="0.69" stop-color="#20282d"/><stop offset="1" stop-color="#9ca9aa"/></linearGradient><linearGradient id="aqua" x2=".83" y2=".6"><stop offset="0" stop-color="#257b7a"/><stop offset="0.29" stop-color="#b5fff8"/><stop offset="0.48" stop-color="#7ee4db"/><stop offset="0.8" stop-color="#3bb2af"/><stop offset="1" stop-color="#19565c"/></linearGradient><linearGradient id="ribbon" x2=".98" y2=".24"><stop offset="0" stop-color="#155c63"/><stop offset="0.27" stop-color="#58d8d0"/><stop offset="0.43" stop-color="#c7fff9"/><stop offset="0.59" stop-color="#4fcac3"/><stop offset="0.82" stop-color="#1b696a"/><stop offset="1" stop-color="#0e181a"/></linearGradient><linearGradient id="fiber" ><stop offset="0" stop-color="#181b1e"/><stop offset="0.48" stop-color="#b7c1c5"/><stop offset="1" stop-color="#0d1214"/></linearGradient><linearGradient id="ink" x2=".83" y2=".6"><stop offset="0" stop-color="#3d4549"/><stop offset="0.23" stop-color="#191f22"/><stop offset="0.6" stop-color="#0b1014"/><stop offset="0.9" stop-color="#262f33"/><stop offset="1" stop-color="#12181b"/></linearGradient><pattern id="twill" width="12" height="12" patternTransform="rotate(32)" patternUnits="userSpaceOnUse">
+<path d="M0 0h6v6H0zM6 6h6v6H6z" fill="url(#fiber)"/></pattern>
+<radialGradient id="glow"><stop stop-color="#72eae7" stop-opacity=".55"/><stop offset="1" stop-color="#65e1d8" stop-opacity="0"/></radialGradient>
+<radialGradient id="sky" cx="47%" cy="37%" r="76%"><stop stop-color="#0a0c0e"/><stop offset=".58" stop-color="#111518"/><stop offset="1" stop-color="#060809"/></radialGradient>
+<style>@media (prefers-reduced-motion:no-preference){.spark{animation:shine 5s ease-in-out infinite alternate}@keyframes shine{from{opacity:.40}to{opacity:1}}}</style><clipPath id="frame"><rect width="540" height="184" rx="18"/></clipPath></defs>
+<g clip-path="url(#frame)"><rect width="100%" height="100%" fill="url(#sky)"/>
+<rect width="100%" height="100%" fill="url(#twill)" opacity=".078"/>
+<ellipse cx="449" cy="75" rx="140" ry="153" fill="url(#glow)" opacity=".24"/>
+<g transform="translate(449 75) scale(0.6)">
+<path d="M-244 112C-141 110.0 -35 45.0 231 -160.0" fill="none" stroke="url(#ribbon)" opacity="0.26" stroke-width="1"/>
+<path d="M-244 112C-141 103.6 -35 55.0 231 -152.0" fill="none" stroke="url(#ribbon)" opacity="0.25" stroke-width="1"/>
+<path d="M-244 112C-141 97.3 -35 65.0 231 -144.0" fill="none" stroke="url(#ribbon)" opacity="0.25" stroke-width="1"/>
+<path d="M-244 112C-141 90.9 -35 75.0 231 -136.0" fill="none" stroke="url(#ribbon)" opacity="0.24" stroke-width="1"/>
+<path d="M-244 112C-141 84.5 -35 85.0 231 -128.0" fill="none" stroke="url(#ribbon)" opacity="0.23" stroke-width="1"/>
+<path d="M-244 112C-141 78.2 -35 95.0 231 -120.0" fill="none" stroke="url(#ribbon)" opacity="0.22" stroke-width="1"/>
+<path d="M-244 112C-141 71.8 -35 105.0 231 -112.0" fill="none" stroke="url(#ribbon)" opacity="0.22" stroke-width="1"/>
+<path d="M-244 112C-141 65.5 -35 115.0 231 -104.0" fill="none" stroke="url(#ribbon)" opacity="0.21" stroke-width="1"/>
+<path d="M-244 112C-141 59.1 -35 125.0 231 -96.0" fill="none" stroke="url(#ribbon)" opacity="0.20" stroke-width="1"/>
+<path d="M-244 112C-141 52.7 -35 135.0 231 -88.0" fill="none" stroke="url(#ribbon)" opacity="0.19" stroke-width="1"/>
+<path d="M-244 112C-141 46.4 -35 145.0 231 -80.0" fill="none" stroke="url(#ribbon)" opacity="0.19" stroke-width="1"/>
+<path d="M-244 112C-141 40.0 -35 155.0 231 -72.0" fill="none" stroke="url(#ribbon)" opacity="0.18" stroke-width="1"/>
+<path d="M-244 112C-141 33.6 -35 165.0 231 -64.0" fill="none" stroke="url(#ribbon)" opacity="0.17" stroke-width="1"/>
+<path d="M-244 112C-141 27.3 -35 175.0 231 -56.0" fill="none" stroke="url(#ribbon)" opacity="0.17" stroke-width="1"/>
+<path d="M-244 112C-141 20.9 -35 185.0 231 -48.0" fill="none" stroke="url(#ribbon)" opacity="0.16" stroke-width="1"/>
+<path d="M-244 112C-141 14.5 -35 195.0 231 -40.0" fill="none" stroke="url(#ribbon)" opacity="0.15" stroke-width="1"/>
+<path d="M-244 112C-141 8.2 -35 205.0 231 -32.0" fill="none" stroke="url(#ribbon)" opacity="0.14" stroke-width="1"/>
+<path d="M-244 112C-141 1.8 -35 215.0 231 -24.0" fill="none" stroke="url(#ribbon)" opacity="0.14" stroke-width="1"/>
+<path d="M-244 112C-141 -4.5 -35 225.0 231 -16.0" fill="none" stroke="url(#ribbon)" opacity="0.13" stroke-width="1"/>
+<path d="M-244 112C-141 -10.9 -35 235.0 231 -8.0" fill="none" stroke="url(#ribbon)" opacity="0.12" stroke-width="1"/>
+<path d="M-244 112C-141 -17.3 -35 245.0 231 0.0" fill="none" stroke="url(#ribbon)" opacity="0.11" stroke-width="1"/>
+<path d="M-244 112C-141 -23.6 -35 255.0 231 8.0" fill="none" stroke="url(#ribbon)" opacity="0.11" stroke-width="1"/>
+<path d="M-244 112C-141 -30.0 -35 265.0 231 16.0" fill="none" stroke="url(#ribbon)" opacity="0.10" stroke-width="1"/>
+</g>
+<g transform="translate(378.0 11.1) scale(0.71)"><g transform="rotate(-10 100 90)">
+<rect x="36" y="20" width="104" height="126" rx="19" fill="url(#ink)" stroke="url(#metal)" stroke-width="2.8"/>
+<rect x="49" y="31" width="104" height="126" rx="19" fill="#11171b" stroke="#698080" stroke-width="1.5"/>
+<rect x="64" y="41" width="104" height="126" rx="20" fill="url(#ink)" stroke="url(#aqua)" stroke-width="3"/>
+<rect x="64" y="41" width="104" height="126" rx="20" fill="url(#twill)" opacity=".1"/>
+<path d="M93 48V39Q93 34 100 34H106A10 10 0 0 1 126 34H133Q139 34 139 39V48Q139 53 133 53H99Q93 53 93 48Z" fill="url(#metal)"/>
+<circle cx="116" cy="33" r="3" fill="#0b1415"/>
+<path d="M84 82H141M84 97H124" stroke="#d3e2e4" stroke-width="4" stroke-linecap="round"/>
+<path d="M84 130H144M143 122V138" stroke="#81e5df" stroke-width="4" stroke-linecap="round" />
+<circle cx="86" cy="130" r="5" fill="#a2fff5"/></g></g>
+<path d="M26 39h47" stroke="#81e5df" stroke-width="3" stroke-linecap="round"/>
+<text x="24" y="99" text-anchor="start" font-family="Helvetica Neue,Arial,sans-serif" font-size="32" font-weight="600" letter-spacing="-0.9" fill="#f6f7f6">ProtectedPasteboard</text>
+<text x="26" y="149" text-anchor="start" font-family="Helvetica Neue,Arial,sans-serif" font-size="23" font-weight="400" letter-spacing="0" fill="#c2d0d1">Set rules for the iOS clipboard.</text>
+</g></svg>

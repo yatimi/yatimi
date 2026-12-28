@@ -1,0 +1,24 @@
+query Snapshot($from: DateTime!, $to: DateTime!) {
+  user(login: "yatimi") {
+    contributionsCollection(from: $from, to: $to) {
+      totalRepositoriesWithContributedCommits
+      commitContributionsByRepository(maxRepositories: 100) {
+        repository { nameWithOwner visibility }
+        contributions(first: 100) {
+          pageInfo { hasNextPage }
+          nodes { occurredAt commitCount }
+        }
+      }
+    }
+    repositories(first: 100, ownerAffiliations: OWNER, privacy: PUBLIC, isFork: false) {
+      pageInfo { hasNextPage }
+      nodes {
+        name
+        latestRelease { tagName publishedAt url }
+        releases(first: 30, orderBy: {field: CREATED_AT, direction: DESC}) {
+          nodes { isDraft isPrerelease publishedAt tagName }
+        }
+      }
+    }
+  }
+}
